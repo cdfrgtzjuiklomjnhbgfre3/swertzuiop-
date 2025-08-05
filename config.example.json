@@ -1,0 +1,17 @@
+{
+  "token": "YOUR_BOT_TOKEN_HERE",
+  "clientId": "YOUR_CLIENT_ID_HERE",
+  "guildId": "YOUR_GUILD_ID_HERE",
+  "moderatorRoleId": "1401212903960477857",
+  "ticketCategoryId": "1401229212643491941",
+  "serverLogo": "https://example.com/server-logo.png",
+  "colors": {
+    "success": "#00FF00",
+    "error": "#FF0000",
+    "warning": "#FFA500",
+    "info": "#0099FF",
+    "ban": "#FF0000",
+    "timeout": "#FFA500",
+    "kick": "#FFFF00"
+  }
+} 
